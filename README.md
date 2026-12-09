@@ -8,7 +8,8 @@
 
 🚀 **OpenLens:** [https://openlens-jre0.onrender.com/](https://openlens-jre0.onrender.com/)
 
-🚀 **SerpApi:** [MyProject](https://serpapi.github.io/BuiltWithSerpApi/projects/openlens/)
+
+⭐ **SerpApi:** [MyProject](https://serpapi.github.io/BuiltWithSerpApi/projects/openlens/)
 
 ---
 
